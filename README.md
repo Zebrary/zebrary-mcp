@@ -1,16 +1,20 @@
-<a href="https://zebrary.io">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset=".github/assets/zebrary-wordmark-white.svg">
-    <img src=".github/assets/zebrary-wordmark-black.svg" alt="Zebrary" width="240">
-  </picture>
-</a>
+<p>
+  <a href="https://zebrary.io">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/zebrary-wordmark-white.svg">
+      <img src=".github/assets/zebrary-wordmark-black.svg" alt="Zebrary" width="240">
+    </picture>
+  </a>
+</p>
+<br>
 
-**Applied AI studio. Every delivery measured.**<br>
+**We measure AI before anyone trusts it.**<br>
 The Zebrary MCP server: find the right offer and prepare your project brief, from your own AI assistant.
 
-[zebrary.io](https://zebrary.io) ·
-[![CI](https://github.com/Zebrary/zebrary-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Zebrary/zebrary-mcp/actions/workflows/ci.yml) ·
-[![License: MIT](https://img.shields.io/badge/license-MIT-111111.svg)](LICENSE)
+[![zebrary.io](https://img.shields.io/badge/site-zebrary.io-111111)](https://zebrary.io)
+[![MCP 2026-07-28](https://img.shields.io/badge/MCP-2026--07--28-111111)](https://modelcontextprotocol.io/specification/2026-07-28)
+[![CI](https://github.com/Zebrary/zebrary-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Zebrary/zebrary-mcp/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-111111)](LICENSE)
 
 ---
 
