@@ -1,0 +1,2114 @@
+{
+  "lines": [
+    {
+      "slug": "reliability",
+      "name": {
+        "en": "Reliability",
+        "fr": "Fiabilité"
+      },
+      "tagline": {
+        "en": "Your AI works in production, with the proof.",
+        "fr": "Votre IA tient en production. Preuves à l'appui."
+      },
+      "for": {
+        "en": "For teams with an LLM app or agent in front of real users.",
+        "fr": "Pour les équipes dont l'agent ou l'application LLM a déjà de vrais utilisateurs."
+      },
+      "searchTitle": {
+        "en": "LLM and AI Agent Evaluation and Guardrails",
+        "fr": "Évaluation et garde-fous des LLM et agents IA"
+      },
+      "offers": [
+        "agent-rag-audit",
+        "guardrails-review",
+        "reliability-sprint",
+        "safety-guardrails-sprint",
+        "reliability-watch"
+      ]
+    },
+    {
+      "slug": "efficiency",
+      "name": {
+        "en": "Efficiency",
+        "fr": "Efficience"
+      },
+      "tagline": {
+        "en": "Cheaper, faster, same quality, measured.",
+        "fr": "Moins cher, plus rapide, à qualité égale. Et c'est mesuré."
+      },
+      "for": {
+        "en": "For products whose LLM bill or latency is drifting.",
+        "fr": "Pour les produits dont la facture LLM ou les temps de réponse s'envolent."
+      },
+      "searchTitle": {
+        "en": "LLM Cost and Latency Optimization",
+        "fr": "Réduire les coûts et la latence des LLM"
+      },
+      "offers": [
+        "model-selection-report",
+        "cost-latency-audit",
+        "cost-latency-sprint",
+        "efficiency-watch"
+      ]
+    },
+    {
+      "slug": "build",
+      "name": {
+        "en": "Build",
+        "fr": "Développement"
+      },
+      "tagline": {
+        "en": "Your AI system, built and measured.",
+        "fr": "Votre système d'IA, construit et mesuré."
+      },
+      "for": {
+        "en": "For teams that need a system that does not exist yet.",
+        "fr": "Pour les équipes qui ont besoin d'un système qui n'existe pas encore."
+      },
+      "searchTitle": {
+        "en": "AI Agent, RAG and MCP Server Development",
+        "fr": "Développement d'agents IA, de RAG et de serveurs MCP"
+      },
+      "offers": [
+        "agent-readiness-audit",
+        "feasibility-spike",
+        "mcp-server",
+        "ai-pilot",
+        "ai-system-build",
+        "run-improve"
+      ]
+    },
+    {
+      "slug": "models",
+      "name": {
+        "en": "Models",
+        "fr": "Modèles"
+      },
+      "tagline": {
+        "en": "Your data talks, your model holds.",
+        "fr": "Vos données parlent, votre modèle tient."
+      },
+      "for": {
+        "en": "For teams with data to exploit, or a model to trust.",
+        "fr": "Pour les équipes qui ont des données à valoriser, ou un modèle à fiabiliser."
+      },
+      "searchTitle": {
+        "en": "Machine Learning Models and Data Analysis",
+        "fr": "Modèles de machine learning et analyse de données"
+      },
+      "offers": [
+        "data-exploration-report",
+        "model-audit",
+        "custom-model",
+        "model-care"
+      ]
+    },
+    {
+      "slug": "teams",
+      "name": {
+        "en": "Teams",
+        "fr": "Équipes"
+      },
+      "tagline": {
+        "en": "Your developers build with AI, properly.",
+        "fr": "Vos développeurs codent avec l'IA, sans perdre la maîtrise."
+      },
+      "for": {
+        "en": "For engineering teams adopting coding agents.",
+        "fr": "Pour les équipes de développement qui adoptent les agents de code."
+      },
+      "searchTitle": {
+        "en": "Claude Code and Codex for Engineering Teams",
+        "fr": "Claude Code et Codex pour les équipes de développement"
+      },
+      "offers": [
+        "ai-dev-audit",
+        "ai-dev-standard",
+        "standard-updates"
+      ]
+    },
+    {
+      "slug": "review",
+      "name": {
+        "en": "Review",
+        "fr": "Revue technique"
+      },
+      "tagline": {
+        "en": "An independent read of your AI system, before you bet on it.",
+        "fr": "Un regard indépendant sur votre système d'IA, avant de miser dessus."
+      },
+      "for": {
+        "en": "For CTOs before scaling, companies choosing or acquiring an AI vendor, and investors.",
+        "fr": "Pour les CTO avant de passer à l'échelle, les entreprises qui choisissent ou rachètent un prestataire d'IA, et les investisseurs."
+      },
+      "searchTitle": {
+        "en": "AI Technical Due Diligence and Architecture Review",
+        "fr": "Due diligence technique IA et revue d'architecture"
+      },
+      "offers": [
+        "architecture-review",
+        "full-technical-review"
+      ]
+    }
+  ],
+  "offers": [
+    {
+      "slug": "agent-rag-audit",
+      "name": {
+        "en": "Agent & RAG Audit",
+        "fr": "Audit d'agent et de RAG"
+      },
+      "line": "reliability",
+      "step": "diagnostic",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "$2,500",
+        "fr": "2 500 $"
+      },
+      "usd": 2500,
+      "delay": {
+        "en": "1 week",
+        "fr": "1 semaine"
+      },
+      "payment": {
+        "en": "100% upfront",
+        "fr": "100 % d'avance"
+      },
+      "summary": {
+        "en": "Failure modes mapped on your real traces, annotated cases, recommended judges and a prioritized fix plan.",
+        "fr": "Nous analysons les échanges réels de votre agent pour trouver où et pourquoi il se trompe, puis nous vous remettons un plan de correction par ordre de priorité."
+      },
+      "for": {
+        "en": "Teams with an agent or RAG assistant in front of real users, failing in ways nobody can locate.",
+        "fr": "Les équipes dont l'agent ou l'assistant RAG se trompe face aux utilisateurs, sans qu'on sache où ni pourquoi."
+      },
+      "access": {
+        "en": "An invitation to your observability tool (at least 100 recent traces), or a test endpoint.",
+        "fr": "Un accès invité à votre outil d'observabilité, avec au moins 100 traces récentes, ou à défaut un point d'accès de test (endpoint)."
+      },
+      "domains": [
+        "evaluation",
+        "llm-agents",
+        "rag"
+      ],
+      "get": {
+        "en": [
+          "Written report of failure modes",
+          "Annotated cases from your traces",
+          "LLM judges specified for your top failure modes",
+          "Prioritized fix plan"
+        ],
+        "fr": [
+          "Un rapport écrit sur les types d'erreurs et leurs causes",
+          "Des échanges réels annotés un à un",
+          "Des juges LLM prêts à détecter vos erreurs les plus fréquentes",
+          "Un plan de correction par ordre de priorité"
+        ]
+      },
+      "acceptance": {
+        "en": [
+          "Annotated cases from your traces, each with the input, the observed output, a pass or fail verdict and its reason",
+          "Every failure mode found backed by annotated cases and its frequency in the reviewed sample",
+          "Each recommended judge comes with its pass or fail definition and the cases it must catch",
+          "Every item of the fix plan ranked by impact and effort and linked to the cases it addresses"
+        ],
+        "fr": [
+          "Des cas annotés tirés de vos traces, chacun avec la demande reçue, la réponse obtenue, un verdict (réussi ou échoué) et sa justification",
+          "Chaque type d'erreur relevé illustré par des cas annotés, avec sa fréquence dans l'échantillon étudié",
+          "Chaque juge recommandé fourni avec sa définition de la réussite et de l'échec, et les cas qu'il doit détecter",
+          "Chaque action du plan classée selon son impact et l'effort qu'elle demande, et rattachée aux cas qu'elle corrige"
+        ]
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "No traces and no test endpoint yet? Turn on a tracing tool first, or start with the Reliability Sprint, which sets one up. No assistant in production yet? Start with the Feasibility Spike or the AI Pilot.",
+        "fr": "Pas encore de traces ni de point d'accès de test ? Activez d'abord un outil de traçage, ou commencez par le Sprint fiabilité, qui le met en place. Pas encore d'assistant en production ? Commencez par le Test de faisabilité ou le Pilote IA."
+      },
+      "searchTitle": {
+        "en": "AI Agent and RAG Audit: Find Why Your LLM Fails",
+        "fr": "Audit d'agent IA et de RAG : pourquoi il se trompe"
+      }
+    },
+    {
+      "slug": "guardrails-review",
+      "name": {
+        "en": "Guardrails Review",
+        "fr": "Revue des garde-fous"
+      },
+      "line": "reliability",
+      "step": "diagnostic",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "$2,500",
+        "fr": "2 500 $"
+      },
+      "usd": 2500,
+      "delay": {
+        "en": "1 week",
+        "fr": "1 semaine"
+      },
+      "payment": {
+        "en": "100% upfront",
+        "fr": "100 % d'avance"
+      },
+      "summary": {
+        "en": "Your safety layer tested against forbidden requests, data leaks, misuse and known prompt-injection patterns, with a prioritized fix plan. A defensive review, not a penetration test.",
+        "fr": "Nous soumettons votre IA à des demandes interdites, des tentatives de fuite de données, des détournements et des injections de prompt connues, puis nous vous remettons un plan de correction. Une revue défensive, pas un test d'intrusion."
+      },
+      "for": {
+        "en": "Teams about to launch, answering a customer's security questionnaire, or just after an incident.",
+        "fr": "Les équipes qui s'apprêtent à lancer leur produit, qui doivent répondre au questionnaire sécurité d'un client, ou qui sortent d'un incident."
+      },
+      "access": {
+        "en": "A test endpoint and the authorized scope, in writing.",
+        "fr": "Un point d'accès de test (endpoint) et le périmètre du test, autorisé par écrit."
+      },
+      "domains": [
+        "evaluation",
+        "llm-agents"
+      ],
+      "get": {
+        "en": [
+          "A set of forbidden and risky requests run against your system, including known prompt-injection patterns",
+          "Findings on refusals, leaks and misuse",
+          "Prioritized fix plan"
+        ],
+        "fr": [
+          "Une batterie d'au moins 100 demandes interdites ou à risque, injections de prompt connues comprises, passée sur votre système",
+          "Les refus manqués, les fuites et les détournements constatés",
+          "Un plan de correction par ordre de priorité"
+        ]
+      },
+      "acceptance": {
+        "en": [
+          "At least 100 forbidden or risky requests, covering the categories agreed at kickoff, run against your system and delivered with their results",
+          "Every finding comes with the request, the response obtained and the risk it represents",
+          "Every gap in the plan ranked by risk and effort, with the recommended fix"
+        ],
+        "fr": [
+          "Au moins 100 demandes interdites ou à risque, couvrant les catégories convenues au démarrage, passées sur votre système et remises avec leurs résultats",
+          "Chaque constat accompagné de la demande, de la réponse obtenue et du risque qu'il représente",
+          "Chaque faille du plan classée selon le risque et l'effort, avec la correction recommandée"
+        ]
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "No test endpoint? Set one up first: a staging copy is enough. No guardrails in place yet? Start with the Safety & Guardrails Sprint, which builds and measures them.",
+        "fr": "Pas de point d'accès de test ? Mettez-en un en place d'abord : une copie de préproduction suffit. Pas encore de garde-fous ? Commencez par le Sprint sécurité et garde-fous, qui les construit et les mesure."
+      },
+      "searchTitle": {
+        "en": "LLM Guardrails and Prompt Injection Review",
+        "fr": "Revue des garde-fous LLM et des injections de prompt"
+      }
+    },
+    {
+      "slug": "reliability-sprint",
+      "name": {
+        "en": "Reliability Sprint",
+        "fr": "Sprint fiabilité"
+      },
+      "line": "reliability",
+      "step": "build",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "$15,000",
+        "fr": "15 000 $"
+      },
+      "usd": 15000,
+      "delay": {
+        "en": "3 to 4 weeks",
+        "fr": "3 à 4 semaines"
+      },
+      "payment": {
+        "en": "50% at kickoff, 50% at delivery",
+        "fr": "50 % à la commande, 50 % à la livraison"
+      },
+      "summary": {
+        "en": "Change your agent without breaking it: a golden dataset, LLM judges calibrated on your experts' labels, and a regression suite that runs in your CI.",
+        "fr": "Faites évoluer votre agent sans rien casser. Nous construisons un jeu de questions de référence, des juges automatiques calibrés sur l'avis de vos experts, et des tests de non-régression qui tournent à chaque modification."
+      },
+      "for": {
+        "en": "Teams whose agent is in production and who need to change it without breaking it.",
+        "fr": "Les équipes dont l'agent est en production et doit continuer d'évoluer."
+      },
+      "access": {
+        "en": "NDA, repository access through pull requests you review, CI, and 2-3 hours of written annotation by one of your experts.",
+        "fr": "NDA, accès à votre dépôt (chaque modification passe par une pull request que vous validez) et à votre CI, et 2 à 3 heures d'annotation écrite par l'un de vos experts."
+      },
+      "domains": [
+        "evaluation",
+        "llm-agents"
+      ],
+      "get": {
+        "en": [
+          "Tracing set up if you have none",
+          "Golden dataset built from your domain",
+          "LLM judges calibrated on human annotations",
+          "Regression suite running in your CI",
+          "Agent trajectory evaluation, when your system is an agent",
+          "Final report"
+        ],
+        "fr": [
+          "La traçabilité de votre système, si elle n'existe pas encore",
+          "Un jeu de référence (golden dataset) construit sur votre métier",
+          "Des juges LLM calibrés sur les annotations de vos experts",
+          "Des tests de non-régression intégrés à votre CI",
+          "L'évaluation des enchaînements d'actions de l'agent, si votre système est un agent",
+          "Un rapport final"
+        ]
+      },
+      "acceptance": {
+        "en": [],
+        "fr": []
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "LLM Evaluation Sprint: Golden Dataset, Judges, CI",
+        "fr": "Sprint d'évaluation LLM : jeu de référence, juges, CI"
+      }
+    },
+    {
+      "slug": "safety-guardrails-sprint",
+      "name": {
+        "en": "Safety & Guardrails Sprint",
+        "fr": "Sprint sécurité et garde-fous"
+      },
+      "line": "reliability",
+      "step": "build",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "$9,000",
+        "fr": "9 000 $"
+      },
+      "usd": 9000,
+      "delay": {
+        "en": "2 to 3 weeks",
+        "fr": "2 à 3 semaines"
+      },
+      "payment": {
+        "en": "50% at kickoff, 50% at delivery",
+        "fr": "50 % à la commande, 50 % à la livraison"
+      },
+      "summary": {
+        "en": "Input and output guardrails built and measured both ways: attacks blocked, and legitimate requests wrongly refused. With a test report for your customers' security questionnaires.",
+        "fr": "Nous mettons en place les garde-fous de votre IA et vérifions qu'ils bloquent les attaques sans refuser les demandes légitimes. Vous recevez aussi un rapport de tests à joindre aux questionnaires sécurité de vos clients."
+      },
+      "for": {
+        "en": "SaaS teams selling to large accounts, and agents exposed to the public.",
+        "fr": "Les éditeurs SaaS qui vendent à des grands comptes, et les équipes dont l'agent est ouvert au public."
+      },
+      "access": {
+        "en": "NDA, repository access through pull requests you review, and CI.",
+        "fr": "NDA, accès à votre dépôt (par pull requests que vous validez) et à votre CI."
+      },
+      "domains": [
+        "llm-agents",
+        "evaluation"
+      ],
+      "get": {
+        "en": [
+          "Input and output guardrails built into your system",
+          "Blocking and false-refusal rates measured",
+          "Forbidden-request classes added to your regression suite",
+          "A test report you can attach to security questionnaires (test evidence, not a certification)"
+        ],
+        "fr": [
+          "Des garde-fous intégrés à votre système, sur ce qui entre et sur ce qui sort",
+          "Le taux d'attaques bloquées et le taux de refus injustifiés, mesurés",
+          "Les catégories de demandes interdites ajoutées à vos tests de non-régression",
+          "Un rapport de tests à joindre aux questionnaires sécurité (des preuves de tests, pas une certification)"
+        ]
+      },
+      "acceptance": {
+        "en": [],
+        "fr": []
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "LLM Guardrails Implementation, Measured",
+        "fr": "Mise en place de garde-fous LLM, mesurés"
+      }
+    },
+    {
+      "slug": "reliability-watch",
+      "name": {
+        "en": "Reliability Watch",
+        "fr": "Suivi de fiabilité"
+      },
+      "line": "reliability",
+      "step": "continuity",
+      "entry": false,
+      "recurring": true,
+      "price": {
+        "en": "$1,500/month",
+        "fr": "1 500 $/mois"
+      },
+      "usd": 1500,
+      "delay": {
+        "en": "Monthly, pausable",
+        "fr": "Mensuel, suspendable"
+      },
+      "payment": {
+        "en": "Billed monthly, pausable",
+        "fr": "Facturé chaque mois, suspendable"
+      },
+      "summary": {
+        "en": "Every month, new failures from your production traces added to your golden dataset, your judges re-checked against human labels, and a written quality report.",
+        "fr": "Chaque mois, nous ajoutons à votre jeu de référence les nouvelles erreurs repérées en production, nous vérifions que vos juges restent fiables, et nous vous remettons un rapport qualité."
+      },
+      "for": {
+        "en": "Teams with an evaluation harness in place who want it to keep watching.",
+        "fr": "Les équipes qui disposent déjà d'un banc d'évaluation et veulent qu'il reste à jour."
+      },
+      "access": {
+        "en": "The evaluation harness in place (built during a sprint, or yours), and your traces kept in an observability tool.",
+        "fr": "Le banc d'évaluation en place (construit pendant un sprint, ou le vôtre), et vos traces conservées dans un outil d'observabilité."
+      },
+      "domains": [
+        "evaluation"
+      ],
+      "get": {
+        "en": [
+          "New production failures annotated and added to your golden dataset",
+          "Judges re-checked against human labels",
+          "Regressions from your CI analyzed",
+          "A quality verdict when you consider a model change",
+          "Monthly written report"
+        ],
+        "fr": [
+          "Les nouvelles erreurs de production annotées et ajoutées à votre jeu de référence",
+          "Vos juges revérifiés face aux annotations humaines",
+          "Les régressions détectées par votre CI analysées",
+          "Un avis sur la qualité avant tout changement de modèle",
+          "Un rapport écrit chaque mois"
+        ]
+      },
+      "acceptance": {
+        "en": [
+          "A written report delivered every month",
+          "It states the traces reviewed, the new cases added to the golden dataset and the judges' agreement rate with human labels",
+          "Every regression or new failure mode comes with its recommended fix"
+        ],
+        "fr": [
+          "Un rapport écrit remis chaque mois",
+          "Il indique le nombre de traces examinées, les cas ajoutés au jeu de référence et le taux d'accord entre vos juges et les annotations humaines",
+          "Chaque régression ou nouveau type d'erreur accompagné de la correction recommandée"
+        ]
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "Monthly LLM Quality Monitoring",
+        "fr": "Suivi mensuel de la qualité d'un LLM"
+      }
+    },
+    {
+      "slug": "model-selection-report",
+      "name": {
+        "en": "Model Selection Report",
+        "fr": "Comparatif de modèles"
+      },
+      "line": "efficiency",
+      "step": "diagnostic",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "$1,500",
+        "fr": "1 500 $"
+      },
+      "usd": 1500,
+      "delay": {
+        "en": "1 week",
+        "fr": "1 semaine"
+      },
+      "payment": {
+        "en": "100% upfront",
+        "fr": "100 % d'avance"
+      },
+      "summary": {
+        "en": "Your own examples run on up to five candidate models: quality, cost, latency, and a written recommendation.",
+        "fr": "Nous testons jusqu'à cinq modèles sur vos propres exemples et comparons qualité, coût et rapidité, pour vous dire lequel choisir et pourquoi."
+      },
+      "for": {
+        "en": "Teams choosing a model, or wondering whether a newer or cheaper one would do.",
+        "fr": "Les équipes qui doivent choisir un modèle, ou qui se demandent si un modèle plus récent ou moins cher ferait l'affaire."
+      },
+      "access": {
+        "en": "At least 50 representative examples, exported, with the expected outputs if you have them.",
+        "fr": "Au moins 50 exemples représentatifs de votre usage, exportés, avec les réponses attendues si vous les avez."
+      },
+      "domains": [
+        "evaluation",
+        "cost"
+      ],
+      "get": {
+        "en": [
+          "50 to 200 of your examples run on up to five candidate models",
+          "Quality scored against your expected outputs, or by a judge defined with you",
+          "Cost and latency compared",
+          "Written recommendation"
+        ],
+        "fr": [
+          "De 50 à 200 de vos exemples soumis à cinq modèles au plus",
+          "La qualité notée par rapport à vos réponses attendues, ou par un juge défini avec vous",
+          "Le coût et le temps de réponse comparés",
+          "Une recommandation écrite"
+        ]
+      },
+      "acceptance": {
+        "en": [
+          "Every example run on every candidate model (up to five)",
+          "For each model, quality, cost per 1,000 requests, and median and p95 latency",
+          "The recommendation names the chosen model, its trade-offs and the conditions that would change it"
+        ],
+        "fr": [
+          "Chaque exemple soumis à chaque modèle comparé (cinq au plus)",
+          "Pour chaque modèle, la qualité, le coût pour 1 000 requêtes et le temps de réponse (médian et p95)",
+          "Une recommandation qui nomme le modèle retenu, ses compromis et ce qui pourrait la faire changer"
+        ]
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "LLM Model Selection: Compare Models on Your Data",
+        "fr": "Choisir un modèle LLM : comparatif sur vos données"
+      }
+    },
+    {
+      "slug": "cost-latency-audit",
+      "name": {
+        "en": "Cost & Latency Audit",
+        "fr": "Audit coûts et latence"
+      },
+      "line": "efficiency",
+      "step": "diagnostic",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "$2,500",
+        "fr": "2 500 $"
+      },
+      "usd": 2500,
+      "delay": {
+        "en": "1 week",
+        "fr": "1 semaine"
+      },
+      "payment": {
+        "en": "100% upfront",
+        "fr": "100 % d'avance"
+      },
+      "summary": {
+        "en": "Your logs and invoices analyzed: caching, routing, latency per stage, and estimated savings in dollars.",
+        "fr": "Nous analysons vos logs et vos factures pour trouver où part l'argent et où se perd le temps, puis nous estimons, levier par levier, ce que vous pouvez économiser."
+      },
+      "for": {
+        "en": "Products whose LLM bill grows faster than revenue, or whose users complain about speed.",
+        "fr": "Les produits dont la facture LLM augmente plus vite que le chiffre d'affaires, ou dont les utilisateurs trouvent l'outil lent."
+      },
+      "access": {
+        "en": "An export of at least one month of logs and billing, or an invitation to your observability tool.",
+        "fr": "Un export d'au moins un mois de logs et de facturation, ou un accès invité à votre outil d'observabilité."
+      },
+      "domains": [
+        "cost",
+        "llm-agents"
+      ],
+      "get": {
+        "en": [
+          "Written audit of your logs and invoices",
+          "Cacheability and routing opportunities",
+          "Latency per stage",
+          "Estimated savings in dollars, lever by lever"
+        ],
+        "fr": [
+          "Un audit écrit de vos logs et de vos factures",
+          "Les gains possibles par mise en cache et routage entre modèles",
+          "Le temps de réponse étape par étape",
+          "Les économies estimées en dollars, levier par levier"
+        ]
+      },
+      "acceptance": {
+        "en": [
+          "Cost broken down by feature, step and model",
+          "Median and p95 latency for each step",
+          "Every lever comes with its estimated monthly savings, its risk to quality and its effort, ranked by priority"
+        ],
+        "fr": [
+          "Le coût réparti par fonctionnalité, par étape et par modèle",
+          "Le temps de réponse (médian et p95) de chaque étape",
+          "Chaque levier accompagné de son économie mensuelle estimée, de son risque pour la qualité et de l'effort qu'il demande, par ordre de priorité"
+        ]
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "Less than a month of logs or billing? Turn on usage logging and come back after a month, or start with the Model Selection Report, which only needs examples of your requests.",
+        "fr": "Moins d'un mois de logs ou de facturation ? Activez l'enregistrement de l'usage et revenez dans un mois, ou commencez par le Comparatif de modèles, qui ne demande que des exemples de vos requêtes."
+      },
+      "searchTitle": {
+        "en": "LLM Cost and Latency Audit",
+        "fr": "Audit des coûts et de la latence LLM"
+      }
+    },
+    {
+      "slug": "cost-latency-sprint",
+      "name": {
+        "en": "Cost & Latency Sprint",
+        "fr": "Sprint coûts et latence"
+      },
+      "line": "efficiency",
+      "step": "build",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "$15,000",
+        "fr": "15 000 $"
+      },
+      "usd": 15000,
+      "delay": {
+        "en": "3 to 4 weeks",
+        "fr": "3 à 4 semaines"
+      },
+      "payment": {
+        "en": "50% at kickoff, 50% at delivery",
+        "fr": "50 % à la commande, 50 % à la livraison"
+      },
+      "summary": {
+        "en": "Lower cost and faster responses through routing, caching and compression, shipped with an eval that proves quality did not drop.",
+        "fr": "Nous réduisons vos coûts et vos temps de réponse (routage, mise en cache, compression), et une évaluation prouve que la qualité n'a pas baissé."
+      },
+      "for": {
+        "en": "Teams with a known cost or latency problem who want it fixed, not just measured.",
+        "fr": "Les équipes qui connaissent leur problème de coût ou de lenteur et veulent le régler, pas seulement le mesurer."
+      },
+      "access": {
+        "en": "NDA, repository access through pull requests you review, and a test environment.",
+        "fr": "NDA, accès à votre dépôt (par pull requests que vous validez) et un environnement de test."
+      },
+      "domains": [
+        "cost",
+        "evaluation"
+      ],
+      "get": {
+        "en": [
+          "Routing, caching and compression in your code",
+          "Latency reductions",
+          "An evaluation proving quality parity before each switch",
+          "Where your volume justifies it, a costed plan for a smaller model trained on your data"
+        ],
+        "fr": [
+          "Routage entre modèles, mise en cache et compression intégrés à votre code",
+          "Des temps de réponse réduits",
+          "Une évaluation qui prouve que la qualité tient avant chaque bascule",
+          "Si votre volume le justifie, un plan chiffré pour un modèle plus petit, entraîné sur vos données"
+        ]
+      },
+      "acceptance": {
+        "en": [],
+        "fr": []
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "Reduce LLM Costs and Latency, Quality Proven",
+        "fr": "Réduire les coûts et la latence LLM, qualité prouvée"
+      }
+    },
+    {
+      "slug": "efficiency-watch",
+      "name": {
+        "en": "Efficiency Watch",
+        "fr": "Suivi coûts et latence"
+      },
+      "line": "efficiency",
+      "step": "continuity",
+      "entry": false,
+      "recurring": true,
+      "price": {
+        "en": "$1,500/month",
+        "fr": "1 500 $/mois"
+      },
+      "usd": 1500,
+      "delay": {
+        "en": "Monthly, pausable",
+        "fr": "Mensuel, suspendable"
+      },
+      "payment": {
+        "en": "Billed monthly, pausable",
+        "fr": "Facturé chaque mois, suspendable"
+      },
+      "summary": {
+        "en": "Every month, your cost and latency tracked, the month's new models screened, and the relevant ones tested on your examples.",
+        "fr": "Chaque mois, nous suivons vos coûts et vos temps de réponse, passons en revue les modèles sortis et testons sur vos exemples ceux qui pourraient vous faire économiser."
+      },
+      "for": {
+        "en": "Teams that cut their costs once and want them to stay down.",
+        "fr": "Les équipes qui ont réduit leurs coûts et veulent que ça dure."
+      },
+      "access": {
+        "en": "Read access to billing, and your reference examples (from a model selection report or a sprint).",
+        "fr": "Un accès en lecture à votre facturation, et vos exemples de référence (issus d'un comparatif ou d'un sprint)."
+      },
+      "domains": [
+        "cost"
+      ],
+      "get": {
+        "en": [
+          "Monthly cost and latency tracking",
+          "The month's new models screened, the relevant ones tested on your examples",
+          "Written recommendations"
+        ],
+        "fr": [
+          "Le suivi mensuel de vos coûts et temps de réponse",
+          "Les nouveaux modèles du mois passés en revue, les plus prometteurs testés sur vos exemples",
+          "Des recommandations écrites"
+        ]
+      },
+      "acceptance": {
+        "en": [
+          "A written report delivered every month, with cost and latency compared to the previous month",
+          "The models released during the month screened, the relevant ones tested on your examples for quality, cost and latency",
+          "Every recommendation comes with its estimated savings"
+        ],
+        "fr": [
+          "Un rapport écrit remis chaque mois, avec le coût et le temps de réponse comparés au mois précédent",
+          "Les modèles sortis dans le mois passés en revue, les plus prometteurs testés sur vos exemples en qualité, coût et temps de réponse",
+          "Chaque recommandation accompagnée de son économie estimée"
+        ]
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "Monthly LLM Cost Monitoring and Model Updates",
+        "fr": "Suivi mensuel des coûts LLM et des nouveaux modèles"
+      }
+    },
+    {
+      "slug": "agent-readiness-audit",
+      "name": {
+        "en": "Agent-Readiness Audit",
+        "fr": "Audit de compatibilité avec les agents IA"
+      },
+      "line": "build",
+      "step": "diagnostic",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "$2,000",
+        "fr": "2 000 $"
+      },
+      "usd": 2000,
+      "delay": {
+        "en": "1 week",
+        "fr": "1 semaine"
+      },
+      "payment": {
+        "en": "100% upfront",
+        "fr": "100 % d'avance"
+      },
+      "summary": {
+        "en": "Can AI agents use your product? Ten typical tasks handed to an agent, every failure explained, and a roadmap to fix them.",
+        "fr": "Les agents IA savent-ils utiliser votre produit ? Nous leur confions dix tâches courantes, expliquons chaque échec et vous remettons une feuille de route pour y remédier."
+      },
+      "for": {
+        "en": "SaaS and devtool vendors whose customers want to use the product from Claude, ChatGPT or their own agents.",
+        "fr": "Les éditeurs SaaS et d'outils pour développeurs dont les clients veulent utiliser le produit depuis Claude, ChatGPT ou leurs propres agents."
+      },
+      "access": {
+        "en": "Public documentation and API.",
+        "fr": "Votre documentation publique et votre API : rien à ouvrir de votre côté."
+      },
+      "domains": [
+        "llm-agents"
+      ],
+      "get": {
+        "en": [
+          "Ten typical tasks of your product attempted by an agent through your API or MCP server",
+          "Review of your API and existing MCP servers",
+          "Permissions and tool descriptions",
+          "Discoverability by agents",
+          "Roadmap to an MCP server or skills"
+        ],
+        "fr": [
+          "Dix tâches courantes de votre produit confiées à un agent, via votre API ou votre serveur MCP",
+          "Une revue de votre API et de vos serveurs MCP existants",
+          "Vos permissions et descriptions d'outils",
+          "La façon dont les agents découvrent votre produit",
+          "Une feuille de route vers un serveur MCP ou des skills"
+        ]
+      },
+      "acceptance": {
+        "en": [
+          "Ten typical tasks attempted by an agent, each with its result and the reason for any failure",
+          "Every gap (permissions, tool descriptions, authentication, discoverability) comes with its fix",
+          "A ranked roadmap, with the estimated scope of an MCP server"
+        ],
+        "fr": [
+          "Dix tâches courantes confiées à un agent, chacune avec son résultat et, en cas d'échec, sa cause",
+          "Chaque manque (permissions, descriptions d'outils, authentification, découverte par les agents) accompagné de sa correction",
+          "Une feuille de route par ordre de priorité, avec le périmètre estimé d'un serveur MCP"
+        ]
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "Agent-Readiness Audit: Can AI Agents Use Your SaaS?",
+        "fr": "Votre SaaS est-il utilisable par les agents IA ? Audit"
+      }
+    },
+    {
+      "slug": "feasibility-spike",
+      "name": {
+        "en": "Feasibility Spike",
+        "fr": "Test de faisabilité"
+      },
+      "line": "build",
+      "step": "diagnostic",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "$5,000",
+        "fr": "5 000 $"
+      },
+      "usd": 5000,
+      "delay": {
+        "en": "2 weeks",
+        "fr": "2 semaines"
+      },
+      "payment": {
+        "en": "100% upfront",
+        "fr": "100 % d'avance"
+      },
+      "summary": {
+        "en": "A yes or no answer, with numbers, to \"can AI do this for us?\". LLM or classical machine learning: we pick the technique. Threshold set before the test.",
+        "fr": "L'IA peut-elle le faire pour vous ? Nous fixons ensemble un seuil de réussite, puis nous testons, avec un LLM ou du machine learning classique, et vous obtenez un oui ou un non chiffré."
+      },
+      "for": {
+        "en": "Teams with nothing to audit yet, hesitating to invest: build, buy, or drop it?",
+        "fr": "Les équipes qui n'ont encore rien construit et hésitent : développer, acheter, ou renoncer ?"
+      },
+      "access": {
+        "en": "A representative sample of your data or examples, and the decision this test should inform.",
+        "fr": "Un échantillon représentatif de vos données ou de vos exemples, et la décision que ce test doit éclairer."
+      },
+      "domains": [
+        "evaluation",
+        "llm-agents",
+        "ml",
+        "data"
+      ],
+      "get": {
+        "en": [
+          "A success threshold agreed before the test",
+          "A measured yes or no",
+          "Build-vs-buy comparison when relevant"
+        ],
+        "fr": [
+          "Un seuil de réussite convenu avant le test",
+          "Un oui ou un non, mesuré",
+          "Une comparaison entre développer et acheter, quand elle a du sens"
+        ]
+      },
+      "acceptance": {
+        "en": [
+          "The threshold and test protocol agreed in writing before the test",
+          "The result measured against the threshold, on held-out data",
+          "A yes or no verdict and, if no, what it would take to reach the threshold",
+          "A build-or-buy comparison when an off-the-shelf tool exists"
+        ],
+        "fr": [
+          "Le seuil et le protocole de test convenus par écrit avant le test",
+          "Le résultat mesuré face au seuil, sur des données mises de côté",
+          "Un verdict oui ou non et, si c'est non, ce qu'il faudrait pour atteindre le seuil",
+          "Une comparaison entre développer et acheter quand un outil du marché existe"
+        ]
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "AI Feasibility Study: A Measured Yes or No",
+        "fr": "Étude de faisabilité IA : un oui ou un non chiffré"
+      }
+    },
+    {
+      "slug": "mcp-server",
+      "name": {
+        "en": "MCP Server",
+        "fr": "Serveur MCP"
+      },
+      "line": "build",
+      "step": "build",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "from $8,000",
+        "fr": "à partir de 8 000 $"
+      },
+      "usd": 8000,
+      "delay": {
+        "en": "2 to 6 weeks",
+        "fr": "2 à 6 semaines"
+      },
+      "payment": {
+        "en": "50% at kickoff, 50% at delivery",
+        "fr": "50 % à la commande, 50 % à la livraison"
+      },
+      "summary": {
+        "en": "Your product usable from Claude, ChatGPT and other agents, with tool-selection evals.",
+        "fr": "Nous rendons votre produit utilisable depuis Claude, ChatGPT et les autres agents, et nous mesurons qu'ils choisissent les bons outils."
+      },
+      "for": {
+        "en": "SaaS and devtool vendors ready to let agents act on their product.",
+        "fr": "Les éditeurs SaaS et d'outils pour développeurs prêts à laisser des agents agir dans leur produit."
+      },
+      "access": {
+        "en": "NDA, API access and a test environment.",
+        "fr": "NDA, accès à votre API et un environnement de test."
+      },
+      "domains": [
+        "llm-agents",
+        "evaluation"
+      ],
+      "get": {
+        "en": [
+          "MCP server with authentication",
+          "Evaluation of tool selection by agents",
+          "Documentation"
+        ],
+        "fr": [
+          "Un serveur MCP avec authentification",
+          "Une évaluation du choix des outils par les agents",
+          "La documentation"
+        ]
+      },
+      "acceptance": {
+        "en": [],
+        "fr": []
+      },
+      "priceDrivers": {
+        "en": "The number of tools exposed (about ten included), read-only access or actions, authentication (API key, or OAuth for a remote multi-user server), a local or hosted server, and publication in the Claude and ChatGPT app directories.",
+        "fr": "Le nombre d'outils exposés (une dizaine inclus), la lecture seule ou la possibilité d'agir, l'authentification (clé d'API, ou OAuth pour un serveur distant à plusieurs utilisateurs), un serveur local ou hébergé, et la publication dans les annuaires d'applications de Claude et ChatGPT."
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "MCP Server Development for SaaS Products",
+        "fr": "Développement de serveur MCP pour éditeurs SaaS"
+      }
+    },
+    {
+      "slug": "ai-pilot",
+      "name": {
+        "en": "AI Pilot",
+        "fr": "Pilote IA"
+      },
+      "line": "build",
+      "step": "build",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "$12,000",
+        "fr": "12 000 $"
+      },
+      "usd": 12000,
+      "delay": {
+        "en": "3 weeks",
+        "fr": "3 semaines"
+      },
+      "payment": {
+        "en": "50% at kickoff, 50% at delivery",
+        "fr": "50 % à la commande, 50 % à la livraison"
+      },
+      "summary": {
+        "en": "Your first AI system, working and measured on a real use case in three weeks, ready to grow.",
+        "fr": "Votre premier système d'IA, opérationnel et mesuré sur un vrai cas d'usage en trois semaines, prêt à grandir."
+      },
+      "for": {
+        "en": "Teams that want proof on one use case before committing to a full build.",
+        "fr": "Les équipes qui veulent faire leurs preuves sur un cas d'usage avant de lancer un développement complet."
+      },
+      "access": {
+        "en": "NDA, data and a test environment.",
+        "fr": "NDA, vos données et un environnement de test."
+      },
+      "domains": [
+        "llm-agents",
+        "rag",
+        "evaluation"
+      ],
+      "get": {
+        "en": [
+          "A working system on one real use case",
+          "Its evaluation",
+          "A written plan to extend it"
+        ],
+        "fr": [
+          "Un système qui fonctionne sur un vrai cas d'usage",
+          "Son évaluation",
+          "Un plan écrit pour l'étendre"
+        ]
+      },
+      "acceptance": {
+        "en": [],
+        "fr": []
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "AI Pilot: A Working AI System in Three Weeks",
+        "fr": "Pilote IA : un système opérationnel en trois semaines"
+      }
+    },
+    {
+      "slug": "ai-system-build",
+      "name": {
+        "en": "AI System Build",
+        "fr": "Développement de système d'IA"
+      },
+      "line": "build",
+      "step": "build",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "from $25,000",
+        "fr": "à partir de 25 000 $"
+      },
+      "usd": 25000,
+      "delay": {
+        "en": "4 to 8 weeks",
+        "fr": "4 à 8 semaines"
+      },
+      "payment": {
+        "en": "50% at kickoff, 50% at delivery",
+        "fr": "50 % à la commande, 50 % à la livraison"
+      },
+      "summary": {
+        "en": "A production system (RAG assistant, agent, document extraction, local AI), delivered with its evaluation harness.",
+        "fr": "Nous construisons votre système d'IA (assistant RAG, agent, extraction de documents, IA locale) et le livrons en production avec de quoi mesurer sa qualité."
+      },
+      "for": {
+        "en": "Teams that need an AI system that does not exist yet, and need it to hold up in production.",
+        "fr": "Les équipes qui ont besoin d'un système d'IA qui n'existe pas encore, et qui doit tenir en production."
+      },
+      "access": {
+        "en": "NDA, repository, CI, data, and 2-3 hours of written input from a domain expert.",
+        "fr": "NDA, accès à votre dépôt, à votre CI et à vos données, et 2 à 3 heures d'échanges écrits avec un expert métier."
+      },
+      "domains": [
+        "llm-agents",
+        "rag",
+        "evaluation"
+      ],
+      "get": {
+        "en": [
+          "A production system: RAG assistant, agent, document extraction or local AI",
+          "Its evaluation harness",
+          "Documentation to run it"
+        ],
+        "fr": [
+          "Un système en production : assistant RAG, agent, extraction de documents ou IA locale",
+          "Son banc d'évaluation",
+          "La documentation pour l'exploiter"
+        ]
+      },
+      "acceptance": {
+        "en": [],
+        "fr": []
+      },
+      "priceDrivers": {
+        "en": "The number of data sources and document formats, the integrations with your systems, the user volume and target latency, the hosting (your cloud, or on your own machines), and your security requirements.",
+        "fr": "Le nombre de sources de données et de formats de documents, les intégrations à vos outils, le nombre d'utilisateurs et le temps de réponse visé, l'hébergement (votre cloud ou vos propres machines), et vos exigences de sécurité."
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "Custom AI Agent and RAG Development for Production",
+        "fr": "Développement d'agents IA et de RAG en production"
+      }
+    },
+    {
+      "slug": "run-improve",
+      "name": {
+        "en": "Run & Improve",
+        "fr": "Exploitation et amélioration"
+      },
+      "line": "build",
+      "step": "continuity",
+      "entry": false,
+      "recurring": true,
+      "price": {
+        "en": "$3,000/month",
+        "fr": "3 000 $/mois"
+      },
+      "usd": 3000,
+      "delay": {
+        "en": "Monthly, pausable",
+        "fr": "Mensuel, suspendable"
+      },
+      "payment": {
+        "en": "Billed monthly, pausable",
+        "fr": "Facturé chaque mois, suspendable"
+      },
+      "summary": {
+        "en": "Keep it running, measure it, improve it. Up to two new requests delivered each month, one at a time, in writing.",
+        "fr": "Nous faisons tourner votre système, le mesurons et l'améliorons. Chaque mois, jusqu'à deux nouvelles demandes livrées, une à une, par écrit."
+      },
+      "for": {
+        "en": "Teams with a system in production who want it kept running and improving, without hiring for it.",
+        "fr": "Les équipes qui ont un système en production et veulent qu'il continue de tourner et de progresser, sans recruter pour autant."
+      },
+      "access": {
+        "en": "Access maintained after the build. For systems built by the studio, or reviewed first through a diagnostic.",
+        "fr": "Les accès conservés après le développement. Réservé aux systèmes développés par le studio, ou examinés d'abord lors d'un diagnostic."
+      },
+      "domains": [
+        "llm-agents",
+        "evaluation"
+      ],
+      "get": {
+        "en": [
+          "Operation and monitoring",
+          "Measured improvements",
+          "Up to two requests from your backlog delivered each month, one at a time, each sized to three business days at most (larger ones are quoted)"
+        ],
+        "fr": [
+          "L'exploitation et la supervision",
+          "Des améliorations mesurées",
+          "Jusqu'à deux demandes de votre backlog livrées chaque mois, une à une, de trois jours ouvrés chacune au plus (au-delà, sur devis)"
+        ]
+      },
+      "acceptance": {
+        "en": [
+          "A written report delivered every month",
+          "It states the system's state (errors, quality, cost)",
+          "It lists the requests delivered, each with its measured effect, and the state of the queue"
+        ],
+        "fr": [
+          "Un rapport écrit remis chaque mois",
+          "Il indique l'état du système (erreurs, qualité, coût)",
+          "Il liste les demandes livrées, chacune avec son effet mesuré, et l'état de la file d'attente"
+        ]
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "AI System Maintenance and Improvement",
+        "fr": "Maintenance et amélioration de systèmes d'IA"
+      }
+    },
+    {
+      "slug": "data-exploration-report",
+      "name": {
+        "en": "Data Exploration Report",
+        "fr": "Analyse exploratoire de données"
+      },
+      "line": "models",
+      "step": "diagnostic",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "$2,500",
+        "fr": "2 500 $"
+      },
+      "usd": 2500,
+      "delay": {
+        "en": "1 week",
+        "fr": "1 semaine"
+      },
+      "payment": {
+        "en": "100% upfront",
+        "fr": "100 % d'avance"
+      },
+      "summary": {
+        "en": "What your data says, what it cannot say, and the decision or model it justifies.",
+        "fr": "Nous explorons vos données pour répondre à votre question : ce qu'elles montrent, ce qu'elles ne permettent pas de conclure, et la décision ou le modèle qu'elles justifient."
+      },
+      "for": {
+        "en": "Teams sitting on data, unsure what it can support.",
+        "fr": "Les équipes qui ont des données sans savoir ce qu'elles peuvent en tirer."
+      },
+      "access": {
+        "en": "A data export (three tables or files at most), and the question you want answered.",
+        "fr": "Un export de vos données (trois tables ou fichiers au plus), et la question à laquelle vous voulez une réponse."
+      },
+      "domains": [
+        "data"
+      ],
+      "get": {
+        "en": [
+          "What your data shows, with charts",
+          "What it cannot support",
+          "The decision or model it justifies",
+          "A reproducible notebook behind every figure"
+        ],
+        "fr": [
+          "Ce que montrent vos données, graphiques à l'appui",
+          "Leurs limites",
+          "La décision ou le modèle qu'elles justifient",
+          "Un notebook reproductible derrière chaque chiffre"
+        ]
+      },
+      "acceptance": {
+        "en": [
+          "Every finding comes with its chart and the computation behind it, in the notebook",
+          "What the data cannot support, with the reason (gaps, bias, volume)",
+          "A recommendation: a decision, a model, or no action"
+        ],
+        "fr": [
+          "Chaque constat accompagné de son graphique et du calcul qui le produit, dans le notebook",
+          "Ce que les données ne permettent pas de conclure, et pourquoi (manques, biais, volume)",
+          "Une recommandation : une décision, un modèle, ou ne rien faire"
+        ]
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "Exploratory Data Analysis for Business Decisions",
+        "fr": "Analyse exploratoire de données pour décider"
+      }
+    },
+    {
+      "slug": "model-audit",
+      "name": {
+        "en": "Model Audit",
+        "fr": "Audit de modèle"
+      },
+      "line": "models",
+      "step": "diagnostic",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "$3,500",
+        "fr": "3 500 $"
+      },
+      "usd": 3500,
+      "delay": {
+        "en": "1 to 2 weeks",
+        "fr": "1 à 2 semaines"
+      },
+      "payment": {
+        "en": "100% upfront",
+        "fr": "100 % d'avance"
+      },
+      "summary": {
+        "en": "Your model re-tested on data it never saw: real performance against the reported one, leakage, segments, robustness, and a verdict: keep, fix or rebuild.",
+        "fr": "Nous retestons votre modèle sur des données qu'il n'a jamais vues, comparons sa performance réelle à celle annoncée, cherchons les failles, et vous disons s'il faut le garder, le corriger ou le reconstruire."
+      },
+      "for": {
+        "en": "Teams who no longer trust the model they have in production.",
+        "fr": "Les équipes qui n'ont plus confiance dans le modèle qu'elles ont en production."
+      },
+      "access": {
+        "en": "The model or its predictions, the evaluation data, and read access to the training pipeline.",
+        "fr": "Le modèle ou ses prédictions, les données d'évaluation, et un accès en lecture au pipeline d'entraînement."
+      },
+      "domains": [
+        "ml",
+        "evaluation"
+      ],
+      "get": {
+        "en": [
+          "Performance re-measured on data the model never saw, compared to the reported figure",
+          "Data leakage checks",
+          "Performance by segment",
+          "Robustness checks",
+          "A keep, fix or rebuild verdict with a ranked fix plan"
+        ],
+        "fr": [
+          "La performance remesurée sur des données que le modèle n'a jamais vues, comparée au chiffre annoncé",
+          "La recherche de fuites de données",
+          "La performance par segment",
+          "Des tests de robustesse",
+          "Un verdict (garder, corriger ou reconstruire) et un plan de correction par ordre de priorité"
+        ]
+      },
+      "acceptance": {
+        "en": [
+          "Performance re-measured on data the model never saw, compared to the reported figure",
+          "Every check (data leakage, performance by segment, robustness) delivered with its result",
+          "A keep, fix or rebuild verdict, with a ranked fix plan"
+        ],
+        "fr": [
+          "La performance remesurée sur des données que le modèle n'a jamais vues, comparée au chiffre annoncé",
+          "Chaque contrôle (fuites de données, performance par segment, robustesse) remis avec son résultat",
+          "Un verdict (garder, corriger ou reconstruire) et un plan de correction par ordre de priorité"
+        ]
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "No evaluation data, or no access to the model or its predictions? Start with the Data Exploration Report, which tells you what your data can support.",
+        "fr": "Pas de données d'évaluation, ou pas d'accès au modèle ni à ses prédictions ? Commencez par l'Analyse exploratoire de données, qui dit ce que vos données permettent."
+      },
+      "searchTitle": {
+        "en": "ML Model Audit: Real Performance, Leakage, Robustness",
+        "fr": "Audit de modèle ML : performance réelle et robustesse"
+      }
+    },
+    {
+      "slug": "custom-model",
+      "name": {
+        "en": "Custom Model",
+        "fr": "Modèle sur mesure"
+      },
+      "line": "models",
+      "step": "build",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "from $20,000",
+        "fr": "à partir de 20 000 $"
+      },
+      "usd": 20000,
+      "delay": {
+        "en": "4 to 8 weeks",
+        "fr": "4 à 8 semaines"
+      },
+      "payment": {
+        "en": "50% at kickoff, 50% at delivery",
+        "fr": "50 % à la commande, 50 % à la livraison"
+      },
+      "summary": {
+        "en": "A machine learning or deep learning model in production (prediction, classification, time series, vision), tuned on a business metric, interpretable, every experiment tracked.",
+        "fr": "Nous construisons et mettons en production votre modèle de machine learning ou de deep learning (prédiction, classification, séries temporelles, vision), optimisé sur un indicateur qui compte pour votre métier."
+      },
+      "for": {
+        "en": "Teams whose feasibility is established and who need the model in production.",
+        "fr": "Les équipes qui savent que c'est faisable et ont besoin du modèle en production."
+      },
+      "access": {
+        "en": "NDA, data and a deployment environment.",
+        "fr": "NDA, vos données et un environnement de déploiement."
+      },
+      "domains": [
+        "ml",
+        "data"
+      ],
+      "get": {
+        "en": [
+          "A machine learning or deep learning model in production: prediction, classification, time series or vision",
+          "Tuned on a business metric",
+          "Interpretability",
+          "Every experiment tracked"
+        ],
+        "fr": [
+          "Un modèle de machine learning ou de deep learning en production : prédiction, classification, séries temporelles ou vision",
+          "Optimisé sur un indicateur métier",
+          "Des prédictions explicables",
+          "Chaque expérience tracée"
+        ]
+      },
+      "acceptance": {
+        "en": [],
+        "fr": []
+      },
+      "priceDrivers": {
+        "en": "The data volume and number of sources, the data preparation needed, the deployment target (batch, API or embedded), interpretability or regulatory requirements, and the target latency.",
+        "fr": "Le volume de données et le nombre de sources, le travail de préparation des données, la cible de déploiement (traitement par lots, API ou embarqué), les exigences d'explicabilité ou réglementaires, et le temps de réponse visé."
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "Custom Machine Learning and Deep Learning Models",
+        "fr": "Modèles de machine learning et deep learning sur mesure"
+      }
+    },
+    {
+      "slug": "model-care",
+      "name": {
+        "en": "Model Care",
+        "fr": "Maintenance de modèle"
+      },
+      "line": "models",
+      "step": "continuity",
+      "entry": false,
+      "recurring": true,
+      "price": {
+        "en": "$2,000/month",
+        "fr": "2 000 $/mois"
+      },
+      "usd": 2000,
+      "delay": {
+        "en": "Monthly, pausable",
+        "fr": "Mensuel, suspendable"
+      },
+      "payment": {
+        "en": "Billed monthly, pausable",
+        "fr": "Facturé chaque mois, suspendable"
+      },
+      "summary": {
+        "en": "Drift monitoring, retraining when needed (up to once a month), a dashboard and a monthly report.",
+        "fr": "Nous surveillons la dérive de votre modèle, le réentraînons quand il le faut (une fois par mois au plus) et vous remettons chaque mois un rapport et un tableau de bord à jour."
+      },
+      "for": {
+        "en": "Teams with a model in production that has to stay accurate as data changes.",
+        "fr": "Les équipes dont le modèle en production doit rester fiable quand les données évoluent."
+      },
+      "access": {
+        "en": "Access maintained after the build. For models built by the studio, or audited first.",
+        "fr": "Les accès conservés après le développement. Réservé aux modèles développés par le studio, ou audités d'abord."
+      },
+      "domains": [
+        "ml"
+      ],
+      "get": {
+        "en": [
+          "Drift monitoring",
+          "Retraining when needed, up to once a month",
+          "Dashboard",
+          "Monthly written report"
+        ],
+        "fr": [
+          "La surveillance de la dérive",
+          "Un réentraînement si nécessaire, une fois par mois au plus",
+          "Un tableau de bord",
+          "Un rapport écrit chaque mois"
+        ]
+      },
+      "acceptance": {
+        "en": [
+          "A written report delivered every month",
+          "Drift measured on the input data and on performance",
+          "The decision to retrain or not and, after a retraining, the metrics before and after"
+        ],
+        "fr": [
+          "Un rapport écrit remis chaque mois",
+          "La dérive mesurée sur les données d'entrée et sur la performance",
+          "La décision de réentraîner ou non et, après un réentraînement, les métriques avant et après"
+        ]
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "ML Model Monitoring and Retraining",
+        "fr": "Surveillance et réentraînement de modèles ML"
+      }
+    },
+    {
+      "slug": "ai-dev-audit",
+      "name": {
+        "en": "AI Dev Audit",
+        "fr": "Audit du développement assisté par IA"
+      },
+      "line": "teams",
+      "step": "diagnostic",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "$2,000",
+        "fr": "2 000 $"
+      },
+      "usd": 2000,
+      "delay": {
+        "en": "1 week",
+        "fr": "1 semaine"
+      },
+      "payment": {
+        "en": "100% upfront",
+        "fr": "100 % d'avance"
+      },
+      "summary": {
+        "en": "How your team uses coding agents today, measured from your repository history, with the missing rules and docs, the risks, and a plan.",
+        "fr": "Nous mesurons comment votre équipe utilise vraiment les agents de code, à partir de l'historique de votre dépôt, puis nous identifions les règles qui manquent, les risques, et vous remettons un plan."
+      },
+      "for": {
+        "en": "Engineering teams adopting coding agents without guardrails or measurement.",
+        "fr": "Les équipes de développement qui adoptent les agents de code sans cadre ni mesure."
+      },
+      "access": {
+        "en": "Read access to the repository, and a ten-minute written questionnaire for your developers.",
+        "fr": "Un accès en lecture à votre dépôt, et un questionnaire écrit de dix minutes pour vos développeurs."
+      },
+      "domains": [
+        "llm-agents"
+      ],
+      "get": {
+        "en": [
+          "Coding-agent usage measured from your repository history",
+          "Existing agent configuration reviewed (Claude Code, Codex, AGENTS.md and the like)",
+          "Missing rules and documentation",
+          "Risks",
+          "Ranked plan"
+        ],
+        "fr": [
+          "L'usage des agents de code mesuré dans l'historique de votre dépôt",
+          "Une revue de votre configuration actuelle (Claude Code, Codex, AGENTS.md et équivalents)",
+          "Les règles et la documentation qui manquent",
+          "Les risques",
+          "Un plan d'action par ordre de priorité"
+        ]
+      },
+      "acceptance": {
+        "en": [
+          "Usage measured from the repository history (share of agent-assisted commits and pull requests, their fix or revert rate), where it can be detected",
+          "An inventory of the existing agent configuration and its gaps",
+          "Every risk (secrets, unreviewed merges, overly broad permissions) comes with its fix",
+          "A ranked plan"
+        ],
+        "fr": [
+          "L'usage mesuré dans l'historique du dépôt (part des commits et pull requests assistés par un agent, et leur taux de correction ou d'annulation), quand il est détectable",
+          "L'inventaire de votre configuration d'agents et de ses manques",
+          "Chaque risque (secrets, fusions sans relecture, permissions trop larges) accompagné de sa correction",
+          "Un plan par ordre de priorité"
+        ]
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "AI Coding Agents Audit for Engineering Teams",
+        "fr": "Audit de l'usage des agents de code dans votre équipe"
+      }
+    },
+    {
+      "slug": "ai-dev-standard",
+      "name": {
+        "en": "AI Dev Standard",
+        "fr": "Standard de développement IA"
+      },
+      "line": "teams",
+      "step": "build",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "$5,000",
+        "fr": "5 000 $"
+      },
+      "usd": 5000,
+      "delay": {
+        "en": "1 to 2 weeks",
+        "fr": "1 à 2 semaines"
+      },
+      "payment": {
+        "en": "50% at kickoff, 50% at delivery",
+        "fr": "50 % à la commande, 50 % à la livraison"
+      },
+      "summary": {
+        "en": "A ready-made standard for Claude Code and Codex, installed and adapted: rules, docs, conventions, review agents, git guardrails. In open formats (AGENTS.md, skills) that other agents can read too.",
+        "fr": "Nous installons dans votre dépôt un cadre éprouvé pour Claude Code et Codex : règles, documentation, conventions, agents de relecture et garde-fous git, adaptés à votre équipe. Dans des formats ouverts (AGENTS.md, skills) que d'autres agents savent lire."
+      },
+      "for": {
+        "en": "Teams who want coding agents to follow the same rules as their engineers.",
+        "fr": "Les équipes qui veulent que les agents de code suivent les mêmes règles que leurs développeurs."
+      },
+      "access": {
+        "en": "Repository access.",
+        "fr": "Un accès à votre dépôt."
+      },
+      "domains": [
+        "llm-agents"
+      ],
+      "get": {
+        "en": [
+          "Rules and documentation for coding agents",
+          "Conventions",
+          "Review agents",
+          "Git guardrails",
+          "Adapted to one repository (more on quote)"
+        ],
+        "fr": [
+          "Des règles et une documentation pour les agents de code",
+          "Vos conventions",
+          "Des agents de relecture",
+          "Des garde-fous git",
+          "Le tout adapté à un dépôt (les suivants sur devis)"
+        ]
+      },
+      "acceptance": {
+        "en": [],
+        "fr": []
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "Claude Code and Codex Setup for Your Repository",
+        "fr": "Configuration de Claude Code et Codex pour votre dépôt"
+      }
+    },
+    {
+      "slug": "standard-updates",
+      "name": {
+        "en": "Standard Updates",
+        "fr": "Mises à jour du standard"
+      },
+      "line": "teams",
+      "step": "continuity",
+      "entry": false,
+      "recurring": true,
+      "price": {
+        "en": "$500/month",
+        "fr": "500 $/mois"
+      },
+      "usd": 500,
+      "delay": {
+        "en": "Monthly, pausable",
+        "fr": "Mensuel, suspendable"
+      },
+      "payment": {
+        "en": "Billed monthly, pausable",
+        "fr": "Facturé chaque mois, suspendable"
+      },
+      "summary": {
+        "en": "Your standard kept current as the tools evolve, reviewed every month.",
+        "fr": "Chaque mois, nous suivons les nouvelles versions des outils et mettons votre cadre à jour quand elles le justifient."
+      },
+      "for": {
+        "en": "Teams running the AI Dev Standard.",
+        "fr": "Les équipes qui utilisent le Standard de développement IA."
+      },
+      "access": {
+        "en": "Repository access.",
+        "fr": "Un accès à votre dépôt."
+      },
+      "domains": [
+        "llm-agents"
+      ],
+      "get": {
+        "en": [
+          "A monthly review of the tool releases",
+          "The relevant updates to your standard, delivered as pull requests you review"
+        ],
+        "fr": [
+          "Une revue mensuelle des nouvelles versions des outils",
+          "Les mises à jour utiles de votre cadre, livrées par pull requests que vous validez"
+        ]
+      },
+      "acceptance": {
+        "en": [
+          "A written monthly log of the updates, each linked to the tool release that prompted it and delivered as a pull request you review"
+        ],
+        "fr": [
+          "Un journal écrit des mises à jour remis chaque mois, chacune rattachée à la nouveauté d'outil qui l'a motivée et livrée par une pull request que vous validez"
+        ]
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "Claude Code and Codex Standard Updates",
+        "fr": "Mises à jour de votre cadre Claude Code et Codex"
+      }
+    },
+    {
+      "slug": "architecture-review",
+      "name": {
+        "en": "Architecture Review",
+        "fr": "Revue d'architecture"
+      },
+      "line": "review",
+      "step": "diagnostic",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "$3,500",
+        "fr": "3 500 $"
+      },
+      "usd": 3500,
+      "delay": {
+        "en": "1 week",
+        "fr": "1 semaine"
+      },
+      "payment": {
+        "en": "100% upfront",
+        "fr": "100 % d'avance"
+      },
+      "summary": {
+        "en": "An independent read of your AI system against the need it serves: architecture, maintainability, how it holds at ten times the load, risks, and a written verdict.",
+        "fr": "Nous examinons votre système d'IA au regard du besoin qu'il sert : architecture, maintenabilité, capacité à tenir dix fois la charge, risques. Vous recevez un verdict écrit et des recommandations."
+      },
+      "for": {
+        "en": "CTOs before scaling, companies choosing or acquiring an AI vendor, and investors.",
+        "fr": "Les CTO avant un passage à l'échelle, les entreprises qui choisissent ou rachètent un prestataire d'IA, et les investisseurs."
+      },
+      "access": {
+        "en": "Documentation, read access to the code, and the business need described in writing.",
+        "fr": "La documentation, un accès en lecture au code, et votre besoin métier décrit par écrit."
+      },
+      "domains": [
+        "llm-agents",
+        "cost",
+        "evaluation"
+      ],
+      "get": {
+        "en": [
+          "Architecture map, checked against your business need",
+          "Maintainability of the code, tests and documentation",
+          "Cost and capacity projected at ten times current usage",
+          "Risks",
+          "Written verdict with ranked recommendations"
+        ],
+        "fr": [
+          "Une carte de l'architecture, confrontée à votre besoin métier",
+          "La maintenabilité du code, des tests et de la documentation",
+          "Le coût et la capacité projetés à dix fois l'usage actuel",
+          "Les risques",
+          "Un verdict écrit et des recommandations par ordre de priorité"
+        ]
+      },
+      "acceptance": {
+        "en": [
+          "An architecture map with the role of each component",
+          "Every finding (maintainability, scalability, cost, security) rated and backed by evidence from the code or documentation",
+          "Cost and capacity projected at ten times current usage, with the assumptions written down",
+          "A written verdict and ranked recommendations"
+        ],
+        "fr": [
+          "Une carte de l'architecture, avec le rôle de chaque composant",
+          "Chaque constat (maintenabilité, montée en charge, coût, sécurité) noté et appuyé sur des éléments du code ou de la documentation",
+          "Le coût et la capacité projetés à dix fois l'usage actuel, hypothèses écrites",
+          "Un verdict écrit et des recommandations par ordre de priorité"
+        ]
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "AI Architecture Review and Technical Due Diligence",
+        "fr": "Revue d'architecture IA et due diligence technique"
+      }
+    },
+    {
+      "slug": "full-technical-review",
+      "name": {
+        "en": "Full Technical Review",
+        "fr": "Revue technique complète"
+      },
+      "line": "review",
+      "step": "build",
+      "entry": true,
+      "recurring": false,
+      "price": {
+        "en": "$12,000",
+        "fr": "12 000 $"
+      },
+      "usd": 12000,
+      "delay": {
+        "en": "2 to 3 weeks",
+        "fr": "2 à 3 semaines"
+      },
+      "payment": {
+        "en": "50% at kickoff, 50% at delivery",
+        "fr": "50 % à la commande, 50 % à la livraison"
+      },
+      "summary": {
+        "en": "The complete written review before a heavy decision: architecture, quality re-measured, data, unit economics and team practices.",
+        "fr": "Avant une décision lourde, la revue écrite complète : architecture, qualité remesurée, données, économie unitaire et pratiques de l'équipe."
+      },
+      "for": {
+        "en": "Companies about to acquire, choose a vendor or invest, who need the full picture first.",
+        "fr": "Les entreprises qui s'apprêtent à racheter, à choisir un prestataire ou à investir, et qui veulent le tableau complet avant de s'engager."
+      },
+      "access": {
+        "en": "NDA, data room or documentation, code access, and a test environment to run the evaluation.",
+        "fr": "NDA, data room ou documentation, accès au code, et un environnement de test pour relancer l'évaluation."
+      },
+      "domains": [
+        "evaluation",
+        "cost",
+        "data",
+        "llm-agents"
+      ],
+      "get": {
+        "en": [
+          "Everything in the architecture review",
+          "Quality re-measured by running an evaluation",
+          "Data and its risks",
+          "Unit economics",
+          "Engineering practices",
+          "Ranked recommendations"
+        ],
+        "fr": [
+          "Tout le contenu de la revue d'architecture",
+          "La qualité remesurée en relançant une évaluation",
+          "Les données et leurs risques",
+          "L'économie unitaire",
+          "Les pratiques d'ingénierie",
+          "Des recommandations par ordre de priorité"
+        ]
+      },
+      "acceptance": {
+        "en": [],
+        "fr": []
+      },
+      "priceDrivers": {
+        "en": "",
+        "fr": ""
+      },
+      "notReady": {
+        "en": "",
+        "fr": ""
+      },
+      "searchTitle": {
+        "en": "Full AI Technical Due Diligence Report",
+        "fr": "Due diligence technique IA complète"
+      }
+    }
+  ],
+  "domains": [
+    {
+      "key": "llm-agents",
+      "offers": [
+        "agent-rag-audit",
+        "guardrails-review",
+        "reliability-sprint",
+        "safety-guardrails-sprint",
+        "cost-latency-audit",
+        "agent-readiness-audit",
+        "feasibility-spike",
+        "mcp-server",
+        "ai-pilot",
+        "ai-system-build",
+        "run-improve",
+        "ai-dev-audit",
+        "ai-dev-standard",
+        "standard-updates",
+        "architecture-review",
+        "full-technical-review"
+      ]
+    },
+    {
+      "key": "rag",
+      "offers": [
+        "agent-rag-audit",
+        "ai-pilot",
+        "ai-system-build"
+      ]
+    },
+    {
+      "key": "ml",
+      "offers": [
+        "feasibility-spike",
+        "model-audit",
+        "custom-model",
+        "model-care"
+      ]
+    },
+    {
+      "key": "data",
+      "offers": [
+        "feasibility-spike",
+        "data-exploration-report",
+        "custom-model",
+        "full-technical-review"
+      ]
+    },
+    {
+      "key": "evaluation",
+      "offers": [
+        "agent-rag-audit",
+        "guardrails-review",
+        "reliability-sprint",
+        "safety-guardrails-sprint",
+        "reliability-watch",
+        "model-selection-report",
+        "cost-latency-sprint",
+        "feasibility-spike",
+        "mcp-server",
+        "ai-pilot",
+        "ai-system-build",
+        "run-improve",
+        "model-audit",
+        "architecture-review",
+        "full-technical-review"
+      ]
+    },
+    {
+      "key": "cost",
+      "offers": [
+        "model-selection-report",
+        "cost-latency-audit",
+        "cost-latency-sprint",
+        "efficiency-watch",
+        "architecture-review",
+        "full-technical-review"
+      ]
+    }
+  ],
+  "problems": [
+    {
+      "text": {
+        "en": "Your RAG answers sound right, cite the wrong page, and your customers notice.",
+        "fr": "Votre RAG répond avec assurance, cite la mauvaise page, et vos clients s'en aperçoivent."
+      },
+      "line": "reliability"
+    },
+    {
+      "text": {
+        "en": "Your agent works in the demo, then fails on real users, and nobody can say where or why.",
+        "fr": "Votre agent fonctionne en démo, puis échoue face aux vrais utilisateurs, et personne ne sait dire où ni pourquoi."
+      },
+      "line": "reliability"
+    },
+    {
+      "text": {
+        "en": "A customer's security questionnaire asks how your AI refuses what it should, and you have no evidence.",
+        "fr": "Le questionnaire sécurité d'un client demande comment votre IA refuse ce qu'elle doit refuser, et vous n'avez aucune preuve à fournir."
+      },
+      "line": "reliability"
+    },
+    {
+      "text": {
+        "en": "Your LLM bill grows faster than your revenue, and users complain it is slow.",
+        "fr": "Votre facture LLM augmente plus vite que votre chiffre d'affaires, et vos utilisateurs trouvent l'outil lent."
+      },
+      "line": "efficiency"
+    },
+    {
+      "text": {
+        "en": "You have to decide: build it, buy it, or drop it. Without numbers.",
+        "fr": "Vous devez choisir entre développer, acheter ou renoncer. Sans chiffres pour trancher."
+      },
+      "line": "build"
+    },
+    {
+      "text": {
+        "en": "Your customers want to use your product from Claude, ChatGPT or their own agents.",
+        "fr": "Vos clients veulent utiliser votre produit depuis Claude, ChatGPT ou leurs propres agents."
+      },
+      "line": "build"
+    },
+    {
+      "text": {
+        "en": "You need a model, but you don't know if your data can support one, or you no longer trust the one you have.",
+        "fr": "Il vous faut un modèle sans savoir si vos données le permettent, ou vous ne faites plus confiance au vôtre."
+      },
+      "line": "models"
+    },
+    {
+      "text": {
+        "en": "You have data, and you need a read solid enough to decide on.",
+        "fr": "Vous avez des données, et il vous faut une analyse assez solide pour décider."
+      },
+      "line": "models"
+    },
+    {
+      "text": {
+        "en": "Your developers adopted coding agents, without rules, guardrails or measurement.",
+        "fr": "Vos développeurs utilisent des agents de code, sans règles, sans garde-fous et sans mesure."
+      },
+      "line": "teams"
+    },
+    {
+      "text": {
+        "en": "You are about to scale, buy or invest in an AI system, and need to know whether it will hold.",
+        "fr": "Vous vous apprêtez à passer à l'échelle, à acheter ou à investir dans un système d'IA, et devez savoir s'il tiendra."
+      },
+      "line": "review"
+    }
+  ]
+}

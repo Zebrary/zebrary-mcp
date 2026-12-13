@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "zebrary-mcp",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-12-01",
+  // Invocation logs would record request headers: only our own log lines (method, tool name, status, duration) are kept.
+  "observability": { "enabled": true, "logs": { "invocation_logs": false } },
+  "routes": [{ "pattern": "mcp.zebrary.io", "custom_domain": true }],
+  "vars": {
+    "CATALOG_URL": "https://zebrary.io/catalog.json",
+  },
+  // Generous on purpose: hosted clients (claude.ai connectors, for one) reach the server from a few shared addresses.
+  "ratelimits": [
+    {
+      "name": "RATE_LIMITER",
+      "namespace_id": "1003",
+      "simple": { "limit": 300, "period": 60 },
+    },
+  ],
+}

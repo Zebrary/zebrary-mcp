@@ -1,0 +1,35 @@
+{
+  "name": "zebrary-mcp",
+  "version": "1.0.0",
+  "description": "Public MCP server of Zebrary, the applied AI studio: find the offer that fits your situation and prepare a project brief from your own AI assistant.",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "wrangler dev --var CATALOG_URL:http://localhost:4321/catalog.json",
+    "deploy": "wrangler deploy",
+    "types": "wrangler types",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm run lint && npm run format:check && npm run test",
+    "fixture": "node scripts/update-fixture.mjs"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.10.3",
+    "@eslint/js": "^10.0.1",
+    "@modelcontextprotocol/client": "^2.4.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2",
+    "typescript": "~6.0",
+    "typescript-eslint": "^8.74.0",
+    "vitest": "^4.1.12",
+    "wrangler": "^4.171.0"
+  }
+}

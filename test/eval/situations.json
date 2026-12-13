@@ -1,0 +1,171 @@
+[
+  {
+    "situation": "Our support chatbot answers from our docs but quotes the wrong article about one time in ten.",
+    "expected": ["agent-rag-audit"]
+  },
+  {
+    "situation": "The agent worked great in the demo, but with real users it fails and we cannot tell where or why.",
+    "expected": ["agent-rag-audit"]
+  },
+  { "situation": "Our RAG hallucinates answers that are not in the knowledge base.", "expected": ["agent-rag-audit"] },
+  {
+    "situation": "Customers say our AI assistant gives confident but wrong answers about our pricing.",
+    "expected": ["agent-rag-audit"]
+  },
+  {
+    "situation": "We have Langfuse traces of our agent but nobody has time to look at them and find what goes wrong.",
+    "expected": ["agent-rag-audit"]
+  },
+  {
+    "situation": "Every time we change the prompt, something else breaks in our agent. We need regression tests in CI.",
+    "expected": ["reliability-sprint"]
+  },
+  {
+    "situation": "We want a golden dataset and LLM judges to evaluate our assistant before each release.",
+    "expected": ["reliability-sprint"]
+  },
+  {
+    "situation": "An enterprise customer sent a security questionnaire asking how our AI handles prompt injection.",
+    "expected": ["guardrails-review", "safety-guardrails-sprint"]
+  },
+  {
+    "situation": "We launch a public-facing agent next month and worry about jailbreaks and data leaks.",
+    "expected": ["guardrails-review", "safety-guardrails-sprint"]
+  },
+  {
+    "situation": "Our assistant leaked another customer's data in a response. We need to fix our safety layer.",
+    "expected": ["guardrails-review", "safety-guardrails-sprint"]
+  },
+  {
+    "situation": "We need input and output guardrails that block attacks without refusing legitimate requests.",
+    "expected": ["safety-guardrails-sprint"]
+  },
+  {
+    "situation": "We already have evals in place and want someone to keep monitoring quality every month.",
+    "expected": ["reliability-watch"]
+  },
+  {
+    "situation": "Our OpenAI bill tripled in three months and it grows faster than revenue.",
+    "expected": ["cost-latency-audit", "cost-latency-sprint"]
+  },
+  {
+    "situation": "Users complain the assistant takes 12 seconds to answer.",
+    "expected": ["cost-latency-audit", "cost-latency-sprint"]
+  },
+  {
+    "situation": "We want to cut LLM costs with caching and model routing without losing quality.",
+    "expected": ["cost-latency-sprint", "cost-latency-audit"]
+  },
+  {
+    "situation": "Which LLM should we use for our use case? GPT, Claude, Gemini or an open-source model?",
+    "expected": ["model-selection-report"]
+  },
+  {
+    "situation": "A new cheaper model came out. Would it be good enough to replace the one we use?",
+    "expected": ["model-selection-report", "efficiency-watch"]
+  },
+  {
+    "situation": "We reduced our inference costs last quarter and want to keep them low as new models appear.",
+    "expected": ["efficiency-watch"]
+  },
+  {
+    "situation": "Our customers want to use our SaaS from ChatGPT and Claude through agents.",
+    "expected": ["agent-readiness-audit", "mcp-server"]
+  },
+  { "situation": "We want to build an MCP server for our API.", "expected": ["mcp-server"] },
+  {
+    "situation": "Can AI agents actually use our product? We have no idea where they would fail.",
+    "expected": ["agent-readiness-audit"]
+  },
+  {
+    "situation": "Could AI automate the processing of our supplier invoices? We do not know if it is feasible.",
+    "expected": ["feasibility-spike"]
+  },
+  {
+    "situation": "Build, buy or drop: we need numbers before investing in an AI project.",
+    "expected": ["feasibility-spike"]
+  },
+  {
+    "situation": "We want a first AI use case working in production quickly to convince the board.",
+    "expected": ["ai-pilot"]
+  },
+  {
+    "situation": "We need a document extraction system for contracts that holds up in production.",
+    "expected": ["ai-system-build"]
+  },
+  {
+    "situation": "Build us a RAG assistant over our internal documentation, with evaluation.",
+    "expected": ["ai-system-build", "ai-pilot"]
+  },
+  {
+    "situation": "We have an AI system in production and no one in-house to maintain and improve it.",
+    "expected": ["run-improve"]
+  },
+  {
+    "situation": "We have years of sales data and want to know what it can tell us before deciding anything.",
+    "expected": ["data-exploration-report"]
+  },
+  {
+    "situation": "Our churn prediction model accuracy dropped and we no longer trust it.",
+    "expected": ["model-audit", "model-care"]
+  },
+  { "situation": "We suspect data leakage in the model our previous vendor built.", "expected": ["model-audit"] },
+  {
+    "situation": "We need a demand forecasting model in production, tuned on a business metric.",
+    "expected": ["custom-model"]
+  },
+  {
+    "situation": "Our model must be monitored for drift and retrained when the data changes.",
+    "expected": ["model-care"]
+  },
+  {
+    "situation": "Our developers use Cursor and Claude Code with no rules, and code quality is slipping.",
+    "expected": ["ai-dev-audit", "ai-dev-standard"]
+  },
+  {
+    "situation": "Set up AGENTS.md, conventions and review agents so coding agents follow our engineering rules.",
+    "expected": ["ai-dev-standard"]
+  },
+  {
+    "situation": "We are about to scale our AI system ten times. Will the architecture hold?",
+    "expected": ["architecture-review"]
+  },
+  {
+    "situation": "We are investors doing technical due diligence on an AI startup before the series A.",
+    "expected": ["architecture-review", "full-technical-review"]
+  },
+  {
+    "situation": "We are acquiring a company and need a full review of their AI stack, data and unit economics.",
+    "expected": ["full-technical-review"]
+  },
+  {
+    "situation": "Notre RAG cite la mauvaise page du manuel et nos clients s'en plaignent.",
+    "expected": ["agent-rag-audit"]
+  },
+  { "situation": "Notre agent hallucine en production et on ne sait pas pourquoi.", "expected": ["agent-rag-audit"] },
+  {
+    "situation": "Notre facture OpenAI explose et les réponses sont lentes.",
+    "expected": ["cost-latency-audit", "cost-latency-sprint"]
+  },
+  { "situation": "Quel modèle choisir pour notre assistant client ?", "expected": ["model-selection-report"] },
+  {
+    "situation": "Un grand compte nous demande comment notre IA résiste aux injections de prompt.",
+    "expected": ["guardrails-review", "safety-guardrails-sprint"]
+  },
+  {
+    "situation": "Est-ce que l'IA pourrait automatiser le traitement de nos devis ? On ne sait pas si c'est faisable.",
+    "expected": ["feasibility-spike"]
+  },
+  {
+    "situation": "Nos développeurs utilisent des agents de code sans règles ni garde-fous.",
+    "expected": ["ai-dev-audit", "ai-dev-standard"]
+  },
+  {
+    "situation": "Notre modèle de prévision ne marche plus aussi bien qu'avant, on n'y croit plus.",
+    "expected": ["model-audit", "model-care"]
+  },
+  {
+    "situation": "Nous allons investir dans une startup IA et voulons savoir si leur système tiendra.",
+    "expected": ["architecture-review", "full-technical-review"]
+  }
+]
