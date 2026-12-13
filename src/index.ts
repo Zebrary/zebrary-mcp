@@ -5,8 +5,9 @@
  * fits their situation and prepare a project brief. Streamable HTTP transport, JSON responses, no session, no
  * authentication, no storage: every request is answered on its own from the public catalogue.
  */
+import { briefTemplate, HOW_TO_FILL } from './brief';
 import { getCatalog } from './catalog';
-import { empty, isAllowedOrigin, json, readBody } from './http';
+import { CORS_HEADERS, empty, isAllowedOrigin, json, readBody } from './http';
 import { ErrorCode, errorBody, handleBody } from './protocol';
 import { SITE } from './site';
 
@@ -19,6 +20,24 @@ const clip = (v: unknown) => (typeof v === 'string' ? v.slice(0, 64) : undefined
 export default {
   async fetch(request, env): Promise<Response> {
     const url = new URL(request.url);
+    // The brief template as plain Markdown, for assistants that read zebrary.io/connect.md without connecting.
+    if (url.pathname === '/brief.md' && request.method === 'GET') {
+      const text = [
+        '<!--',
+        'How to fill it:',
+        ...HOW_TO_FILL.map((line) => `- ${line}`),
+        '-->',
+        '',
+        briefTemplate(),
+      ].join('\n');
+      return new Response(text, {
+        headers: {
+          'Content-Type': 'text/markdown; charset=utf-8',
+          'Cache-Control': 'public, max-age=3600',
+          ...CORS_HEADERS,
+        },
+      });
+    }
     if (url.pathname !== '/mcp' && url.pathname !== '/') {
       return json({ error: 'Not found. The MCP endpoint is /mcp.' }, 404);
     }

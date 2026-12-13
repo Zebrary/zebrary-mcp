@@ -255,6 +255,14 @@ describe('HTTP', () => {
     expect(await res.json()).toMatchObject({ endpoint: 'https://mcp.test/mcp', transport: 'streamable-http' });
   });
 
+  it('serves the brief template as Markdown for assistants without MCP', async () => {
+    const res = await get({}, '/brief.md');
+    expect(res.headers.get('Content-Type')).toContain('text/markdown');
+    const text = await res.text();
+    expect(text).toContain('# Project brief for Zebrary');
+    expect(text).toContain('How to fill it:');
+  });
+
   it('opens no event stream', async () => {
     expect((await get({ Accept: 'text/event-stream' })).status).toBe(405);
   });

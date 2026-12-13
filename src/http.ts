@@ -3,7 +3,7 @@
 /** Largest POST body accepted: a brief is capped at 20,000 characters, so 64 KiB leaves room for the envelope. */
 export const MAX_BODY_BYTES = 64 * 1024;
 
-const CORS = {
+export const CORS_HEADERS = {
   'Access-Control-Allow-Origin': '*',
   'Access-Control-Allow-Methods': 'POST, GET, OPTIONS',
   'Access-Control-Allow-Headers':
@@ -14,11 +14,11 @@ const CORS = {
 export const json = (body: unknown, status = 200, headers: Record<string, string> = {}) =>
   new Response(JSON.stringify(body), {
     status,
-    headers: { 'Content-Type': 'application/json', ...CORS, ...headers },
+    headers: { 'Content-Type': 'application/json', ...CORS_HEADERS, ...headers },
   });
 
 export const empty = (status: number, headers: Record<string, string> = {}) =>
-  new Response(null, { status, headers: { ...CORS, ...headers } });
+  new Response(null, { status, headers: { ...CORS_HEADERS, ...headers } });
 
 /**
  * The specification asks servers to validate `Origin` (it protects local servers from DNS rebinding). This server is

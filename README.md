@@ -96,6 +96,8 @@ minutes, without a redeploy.
 - **Protocol.** MCP revision [2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28) (stateless,
   `server/discover`, header checks) and the earlier revisions 2025-11-25, 2025-06-18 and 2025-03-26, on the same
   endpoint. Plain JSON responses: nothing here is long-running.
+- **Without MCP.** [`zebrary.io/connect.md`](https://zebrary.io/connect.md) tells any assistant how to connect, or
+  how to carry on from the public catalogue; the brief template is also served as plain Markdown at `/brief.md`.
 - **Catalogue.** Validated field by field, with cross references. An invalid or unreachable catalogue never replaces a
   good one: the last good copy keeps being served.
 - **Search.** Words folded, stemmed and weighted by rarity, titles first, in English and French. Measured in CI on

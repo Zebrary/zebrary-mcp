@@ -13,3 +13,4 @@
 - `get_offer` says how to start, and where to start instead when the offer's prerequisites are missing.
 - `get_brief_template` says how to fill the brief in, with or without access to the user's project, in their language.
 - Brief headings recognised whatever the apostrophe, case, accents or level.
+- `GET /brief.md`: the brief template as plain Markdown, for assistants that cannot connect.
