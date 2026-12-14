@@ -26,25 +26,25 @@ if you are not ready for it yet, and prepares a project brief with you.
 https://mcp.zebrary.io/mcp
 ```
 
-No account, no key, nothing to install. Nothing you send is stored.
+No account, no key, nothing to install. Briefs are never stored.
 
 ## Connect
 
 The quickest way, in any AI assistant: paste this prompt.
 
 ```
-Read https://zebrary.io/connect.md, and tell me whether Zebrary could help, and with what.
+Read https://zebrary.io/connect.md
 ```
 
-Your assistant connects to the server if it can, or tells you how, and carries on with the public catalogue in the
-meantime.
+Your assistant answers from the public catalogue and gives you the instruction to add the server to the app you
+use.
 
 Or connect it yourself:
 
 | Client                        | How                                                                                     |
 | ----------------------------- | --------------------------------------------------------------------------------------- |
 | Claude Code                   | `claude mcp add --transport http zebrary https://mcp.zebrary.io/mcp`                    |
-| Claude (web and desktop)      | _Settings → Connectors → Add custom connector_, then paste the URL                      |
+| Claude (web and desktop)      | In _Settings_, open _Connectors_ and add a custom connector with the URL                |
 | Cursor (`~/.cursor/mcp.json`) | `{ "mcpServers": { "zebrary": { "url": "https://mcp.zebrary.io/mcp" } } }`              |
 | VS Code (`.vscode/mcp.json`)  | `{ "servers": { "zebrary": { "type": "http", "url": "https://mcp.zebrary.io/mcp" } } }` |
 
@@ -77,7 +77,7 @@ to its English and French pages.
 
 ## Privacy and security
 
-- **Nothing is stored.** Briefs are checked in memory and never leave the request. The server keeps no session.
+- **Briefs are never stored.** They are checked in memory and never leave the request. The server keeps no session.
 - **No secrets in briefs.** `validate_brief` looks for credentials (API keys, tokens, private keys, passwords,
   connection strings) and refuses to call a brief ready while one is present. The check runs on the server, whatever
   the client does.
