@@ -940,8 +940,8 @@
         "fr": "L'IA peut-elle le faire pour vous ? Nous fixons ensemble un seuil de réussite, puis nous testons, avec un LLM ou du machine learning classique, et vous obtenez un oui ou un non chiffré."
       },
       "for": {
-        "en": "Teams with nothing to audit yet, hesitating to invest: build, buy, or drop it?",
-        "fr": "Les équipes qui n'ont encore rien construit et hésitent : développer, acheter, ou renoncer ?"
+        "en": "Teams with nothing to audit yet, wondering whether AI could automate a task, and hesitating to invest: build, buy, or drop it?",
+        "fr": "Les équipes qui n'ont encore rien construit, se demandent si l'IA pourrait automatiser une tâche, et hésitent : développer, acheter, ou renoncer ?"
       },
       "access": {
         "en": "A representative sample of your data or examples, and the decision this test should inform.",

@@ -16,7 +16,7 @@ interface Case {
 }
 
 /** Floors, set just under the measured scores; raise them when search improves. */
-const MIN_TOP_1 = 0.9;
+const MIN_TOP_1 = 0.95;
 const MIN_TOP_3 = 1;
 
 const all = cases as Case[];
