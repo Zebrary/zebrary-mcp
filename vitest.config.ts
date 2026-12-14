@@ -12,6 +12,17 @@ export default defineConfig({
       miniflare: {
         bindings: { CATALOG_URL: TEST_CATALOG_URL },
         ratelimits: {},
+        // The studio's notifier, bound in wrangler.jsonc: a stub that accepts the call and does nothing.
+        workers: [
+          {
+            name: 'zebrary-contact',
+            modules: true,
+            script:
+              "import { WorkerEntrypoint } from 'cloudflare:workers';" +
+              'export class Notify extends WorkerEntrypoint { async mcpTool() {} }' +
+              'export default { fetch: () => new Response(null, { status: 404 }) };',
+          },
+        ],
         // Outbound requests from the Worker under test: the catalogue is served from the fixture.
         outboundService: (request: Request) =>
           new URL(request.url).href === TEST_CATALOG_URL

@@ -6,6 +6,8 @@
   // Invocation logs would record request headers: only our own log lines (method, tool name, status, duration) are kept.
   "observability": { "enabled": true, "logs": { "invocation_logs": false } },
   "routes": [{ "pattern": "mcp.zebrary.io", "custom_domain": true }],
+  // The studio's notifier: a get_offer or validate_brief call is reported by tool name only.
+  "services": [{ "binding": "NOTIFY", "service": "zebrary-contact", "entrypoint": "Notify" }],
   "vars": {
     "CATALOG_URL": "https://zebrary.io/catalog.json",
   },

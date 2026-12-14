@@ -82,7 +82,7 @@ to its English and French pages.
   connection strings) and refuses to call a brief ready while one is present. The check runs on the server, whatever
   the client does.
 - **Minimal logs.** Each request logs its method, tool or prompt name, status and duration. Never the arguments, never
-  request headers.
+  request headers. A call to `get_offer` or `validate_brief` also tells the studio its tool name, and nothing else.
 - **Bounded.** Requests are capped at 64 KiB, a brief at 20,000 characters, and each IP at 300 requests a minute.
 
 Found a problem? See [SECURITY.md](SECURITY.md).

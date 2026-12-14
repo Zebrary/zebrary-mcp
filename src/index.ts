@@ -11,14 +11,20 @@ import { CORS_HEADERS, empty, isAllowedOrigin, json, readBody } from './http';
 import { ErrorCode, errorBody, handleBody } from './protocol';
 import { SITE } from './site';
 
-/** The rate limiter is bound in production only: local runs and tests have none. */
-type Bindings = Omit<Env, 'RATE_LIMITER'> & { RATE_LIMITER?: RateLimit };
+/** The rate limiter and the notifier are bound in production only: local runs and tests have neither. */
+type Bindings = Omit<Env, 'RATE_LIMITER' | 'NOTIFY'> & {
+  RATE_LIMITER?: RateLimit;
+  NOTIFY?: { mcpTool(tool: string): Promise<void> };
+};
+
+/** Tool calls that tell the studio someone is looking closely: reported by tool name only, never with arguments. */
+const NOTIFIED_TOOLS = new Set(['get_offer', 'validate_brief']);
 
 /** Log fields come from the client: keep them short and never log arguments. */
 const clip = (v: unknown) => (typeof v === 'string' ? v.slice(0, 64) : undefined);
 
 export default {
-  async fetch(request, env): Promise<Response> {
+  async fetch(request, env, ctx): Promise<Response> {
     const url = new URL(request.url);
     // The brief template as plain Markdown, for assistants that read zebrary.io/connect.md without connecting.
     if (url.pathname === '/brief.md' && request.method === 'GET') {
@@ -90,6 +96,16 @@ export default {
         ms: Date.now() - started,
       }),
     );
+    const call = Array.isArray(body) ? undefined : (body as { method?: unknown; params?: { name?: unknown } } | null);
+    if (env.NOTIFY && reply.status === 200 && call?.method === 'tools/call') {
+      const name = call.params?.name;
+      if (typeof name === 'string' && NOTIFIED_TOOLS.has(name))
+        ctx.waitUntil(
+          env.NOTIFY.mcpTool(name).catch((error: unknown) => {
+            console.warn(JSON.stringify({ event: 'notify_failed', message: String(error) }));
+          }),
+        );
+    }
     return reply.body === undefined ? empty(reply.status) : json(reply.body, reply.status);
   },
 } satisfies ExportedHandler<Bindings>;
