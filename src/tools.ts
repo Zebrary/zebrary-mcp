@@ -110,7 +110,7 @@ export const TOOLS = [
     name: 'search_offers',
     title: 'Find the right offer',
     description:
-      'Find the Zebrary offers that fit a situation described in plain words (English or French). Returns up to five offers with price, delivery time and page URL, best match first.',
+      'Find the Zebrary offers that fit a situation described in plain words (English or French). Returns up to five offers with price, delivery time and page URL, best match first, or an empty list with a note when no offer in the catalogue matches.',
     inputSchema: {
       type: 'object',
       properties: {
@@ -257,7 +257,7 @@ export async function callTool(
         const offers = searchOffers(catalog, situation).map((o) => summarize(catalog, o));
         const note = offers.length
           ? 'Best match first. Call get_offer for deliverables and acceptance criteria.'
-          : `No clear match. Describe the situation in other words, call list_offers, or write to ${CONTACT}.`;
+          : 'No offer in the Zebrary catalogue matches this situation. list_offers returns the whole catalogue.';
         return success({ offers, note });
       });
     }

@@ -1,0 +1,93 @@
+[
+  {
+    "situation": "Notre agent support client basé sur un LLM coûte trop cher et répond lentement ; on veut savoir où on perd de l'argent avant de décider quoi corriger.",
+    "expected": "cost-latency-audit",
+    "accepted": ["cost-latency-sprint"]
+  },
+  {
+    "situation": "Notre agent support LLM coûte trop cher et répond lentement, on veut savoir où on perd de l'argent avant de corriger.",
+    "expected": "cost-latency-audit",
+    "accepted": ["cost-latency-sprint"]
+  },
+  {
+    "situation": "On sait que nos coûts LLM viennent de prompts trop longs et d'aucun cache, on veut que ce soit corrigé.",
+    "expected": "cost-latency-sprint"
+  },
+  {
+    "situation": "Notre assistant RAG donne des réponses fausses à nos clients et on ne sait pas pourquoi.",
+    "expected": "agent-rag-audit"
+  },
+  {
+    "situation": "On veut modifier notre agent en prod sans tout casser à chaque changement de prompt.",
+    "expected": "reliability-sprint"
+  },
+  {
+    "situation": "Un client grand compte nous envoie un questionnaire sécurité sur notre chatbot.",
+    "expected": "guardrails-review",
+    "accepted": ["safety-guardrails-sprint"]
+  },
+  {
+    "situation": "On hésite entre GPT, Claude et un modèle open source pour notre cas d'usage.",
+    "expected": "model-selection-report"
+  },
+  {
+    "situation": "Est-ce que l'IA peut automatiser le tri de nos factures fournisseurs ? On n'a rien encore.",
+    "expected": "feasibility-spike"
+  },
+  {
+    "situation": "On a des années de données de ventes et on ne sait pas ce qu'on peut en tirer.",
+    "expected": "data-exploration-report"
+  },
+  {
+    "situation": "Notre modèle de prédiction de churn en production n'a plus l'air fiable.",
+    "expected": "model-audit"
+  },
+  {
+    "situation": "Nos devs utilisent Claude Code et Cursor chacun à leur façon, sans règles.",
+    "expected": "ai-dev-audit",
+    "accepted": ["ai-dev-standard"]
+  },
+  {
+    "situation": "On veut que nos clients puissent utiliser notre SaaS depuis Claude ou ChatGPT.",
+    "expected": "mcp-server",
+    "accepted": ["agent-readiness-audit"]
+  },
+  {
+    "situation": "On envisage de racheter une startup IA, on veut un avis technique indépendant complet.",
+    "expected": "full-technical-review",
+    "accepted": ["architecture-review"]
+  },
+  {
+    "situation": "Our LLM bill is growing faster than revenue.",
+    "expected": "cost-latency-audit"
+  },
+  {
+    "situation": "We want a working AI prototype on one real use case in a few weeks before committing.",
+    "expected": "ai-pilot"
+  },
+  {
+    "situation": "We need a production document-extraction system built, with evaluation.",
+    "expected": "ai-system-build"
+  },
+  {
+    "situation": "Our demand forecasting model drifts every quarter and needs retraining.",
+    "expected": "model-care",
+    "accepted": ["model-audit"]
+  },
+  {
+    "situation": "We already cut our LLM costs and want them to stay down.",
+    "expected": "efficiency-watch"
+  },
+  {
+    "situation": "Is our AI architecture going to hold at 10x the load before we scale?",
+    "expected": "architecture-review"
+  },
+  {
+    "situation": "Je cherche quelqu'un pour refaire le design de mon site vitrine.",
+    "expected": null
+  },
+  {
+    "situation": "We need help with our payroll and accounting.",
+    "expected": null
+  }
+]

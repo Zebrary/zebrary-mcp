@@ -9,8 +9,8 @@ import situations from './eval/situations.json';
 import { catalog } from './helpers';
 
 /** Floors, set just under the measured scores; raise them when search improves. */
-const MIN_HIT_AT_1 = 0.87;
-const MIN_HIT_AT_3 = 0.97;
+const MIN_HIT_AT_1 = 0.93;
+const MIN_HIT_AT_3 = 1;
 
 describe('search quality', () => {
   const runs = situations.map(({ situation, expected }) => {
