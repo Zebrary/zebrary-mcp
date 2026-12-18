@@ -123,6 +123,20 @@ function normalizeHeading(text: string): string {
     .trim();
 }
 
+/**
+ * HTML comments removed until none is left, an unclosed one included: one pass over `<!<!-- -->-- x -->` would leave
+ * a comment behind.
+ */
+function stripComments(text: string): string {
+  let previous: string;
+  let current = text;
+  do {
+    previous = current;
+    current = current.replace(/<!--[\s\S]*?(?:-->|$)/g, '');
+  } while (current !== previous);
+  return current;
+}
+
 /** Section bodies by normalized heading (levels 1 to 3), comments removed. The first occurrence of a heading wins. */
 function sections(text: string): Map<string, string> {
   const found = new Map<string, string>();
@@ -131,13 +145,7 @@ function sections(text: string): Map<string, string> {
     const key = normalizeHeading(h[1] ?? '');
     if (found.has(key)) return;
     const end = headings[i + 1]?.index ?? text.length;
-    found.set(
-      key,
-      text
-        .slice(h.index + h[0].length, end)
-        .replace(/<!--[\s\S]*?-->/g, '')
-        .trim(),
-    );
+    found.set(key, stripComments(text.slice(h.index + h[0].length, end)).trim());
   });
   return found;
 }

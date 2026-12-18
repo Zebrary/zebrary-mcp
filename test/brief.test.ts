@@ -57,6 +57,13 @@ describe('checkBrief', () => {
     expect(result.suggestions[0]).toMatch(/diagnostic/);
   });
 
+  it('counts a section holding only comments as empty, nested or unclosed ones included', () => {
+    for (const comment of ['<!-- hint -->', '<!<!-- -->-- hint -->', '<!-- hint, never closed']) {
+      const text = complete().replace('Details about timing.', comment);
+      expect(checkBrief(text).issues).toEqual(['Missing or empty sections: Timing']);
+    }
+  });
+
   it('is never ready with a secret, and names what to remove', () => {
     const text = complete().replace('Details about access.', 'Use key sk-proj-abcdefghijklmnopqrstuvwx');
     const result = checkBrief(text);
@@ -69,6 +76,7 @@ describe('checkBrief', () => {
       '#'.repeat(MAX_BRIEF_LENGTH),
       '## Problem\n' + ' '.repeat(MAX_BRIEF_LENGTH - 20),
       'a:' + '/'.repeat(MAX_BRIEF_LENGTH),
+      '## Problem\n' + '<!--'.repeat(MAX_BRIEF_LENGTH / 4 - 4),
     ];
     for (const input of inputs) {
       const started = performance.now();
@@ -79,6 +87,8 @@ describe('checkBrief', () => {
 });
 
 describe('findSecrets', () => {
+  // Fake secrets, made up for this test: none was ever valid. The Google sample is split so secret scanners do not
+  // read it as a real key.
   it.each([
     ['private key', '-----BEGIN RSA PRIVATE KEY-----'],
     ['AWS access key', 'AKIAABCDEFGHIJKLMNOP'],
@@ -86,7 +96,7 @@ describe('findSecrets', () => {
     ['GitHub token', 'ghp_abcdefghijklmnopqrstuvwxyz0123456789'],
     ['GitHub token', 'github_pat_11ABCDEFG0abcdefghijklmnopqrstuvwxyz'],
     ['Slack token', 'xoxb-1234567890-abcdefghij'],
-    ['Google API key', 'AIzaSyAbcdefghijklmnopqrstuvwxyz0123456'],
+    ['Google API key', 'AIza' + 'SyAbcdefghijklmnopqrstuvwxyz0123456'],
     ['JSON web token', 'eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOiIxMjM0NTYifQ.abcdefghijklmnop'],
     ['password', 'password: hunter2'],
     ['password', 'mot de passe = secret123'],
