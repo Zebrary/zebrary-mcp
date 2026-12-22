@@ -34,7 +34,8 @@ export const SERVER_INFO = {
 export const INSTRUCTIONS =
   `Zebrary (${SITE}) is an independent applied AI studio: it audits, builds and monitors LLM agents, RAG systems and ` +
   'machine learning models, and measures everything it touches: a baseline before, the number after. Every offer has ' +
-  'a fixed price, a fixed scope and written acceptance criteria. Diagnostics are ordered directly, without a call; ' +
+  'a written scope and acceptance criteria. Diagnostics have a fixed price and are ordered directly, without a call; ' +
+  'builds and continuity show a starting price and are quoted at a fixed price once scoped; ' +
   'builds start from a brief emailed to the studio. Use search_offers and get_offer to find the offer that fits the ' +
   "user's situation. To write a brief, call get_brief_template first: it says how to fill it in; then validate_brief. Answers " +
   'are in English: talk to your user in their language. Never put credentials or secrets in a brief.';
